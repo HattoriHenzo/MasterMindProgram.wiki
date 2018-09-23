@@ -1,1 +1,1 @@
-This is my footer
+Master Mind - Java
